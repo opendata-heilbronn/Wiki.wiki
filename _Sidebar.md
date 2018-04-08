@@ -1,4 +1,7 @@
 - [Home](Home)
+- Allgemeines
+  - [Hitchhiker’s Guide to the CfH](Welcome)
+  - [Als-Letztes-Gehen-Checkliste](Als-Letztes-Gehen-Checkliste)
 - [FabLab](FabLab)
   - [Lasercutter](Lasercutter)
   - [3D Drucker](3D-Drucker)
