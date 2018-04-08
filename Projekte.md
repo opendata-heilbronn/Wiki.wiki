@@ -1,3 +1,8 @@
+**EDIT**: Die Projekte sollen vorzüglich auf der Website dokumentiert werden. 
+Wenn der Dokumentationsbedarf der einer Projektseite auf der Webseite übersteigt (Wie im Fall der Farmbot Doku), dann wird einfach im GitHub Repository ein Wiki erstellt und das benutzt, aber auf der Webseite verlinkt
+
+# Alter Content
+
 Hier sind die Projekte mit externem Wiki / Doku aufgelistet.
 
 - [FarmBot](https://github.com/opendata-heilbronn/farmbot/wiki)
