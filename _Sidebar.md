@@ -1,6 +1,2 @@
-- [Home](/wiki)
+- [Home](/)
 - [FabLab](FabLab)
-- FabLab
-- stuff
-- home
-- Home
