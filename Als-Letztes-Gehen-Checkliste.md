@@ -1,0 +1,6 @@
+- [ ] Fenster alle zu
+- [ ]  Jalousien überall oben
+- [ ]  Schränke geschlossen
+- [ ]  Tische und Boden im Open Space sauber
+- [ ]  Lichter aus (LEDs auch: http://192.168.178.168:8082/devices)
+- [ ]  Oben und unten abschließen 
