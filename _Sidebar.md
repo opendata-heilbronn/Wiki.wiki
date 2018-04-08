@@ -6,3 +6,4 @@
   - [Lasercutter](Lasercutter)
   - [3D Drucker](3D-Drucker)
   - [CNC-Fräse](CNC-Fräse)
+- [Netzwerk-Infrastruktur](CFHN-Netzwerk-Infrastruktur)
