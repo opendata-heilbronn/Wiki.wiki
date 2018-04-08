@@ -13,3 +13,9 @@ Weitere Informationen findet man auch auf der [Website](http://codeforheilbronn.
 - Bilder im [Media Ordner](https://github.com/opendata-heilbronn/Wiki/tree/master/media) des Repositories abspeichern
 - Im Wiki Artikel das Bild mit folgendem Tag einbinden:  
   `![Beschriftung](https://raw.githubusercontent.com/opendata-heilbronn/Wiki/master/media/DATEINAME.PNG)`
+
+## Wichtige Links
+- [Meetup](https://www.meetup.com/de-DE/codeforhn/events/)
+- [GitHub Orga](https://github.com/opendata-heilbronn)
+- [Telegram Gruppe](https://t.me/cowofefe)
+- [Slack](https://codeforhn.slack.com)
