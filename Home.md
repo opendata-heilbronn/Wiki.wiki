@@ -10,5 +10,6 @@ Weitere Informationen findet man auch auf der [Website](http://codeforheilbronn.
 - Grob an der bereits vorhandenen Seitenstruktur orientieren.
 
 ### Bilder einfügen
-- Bilder im [Media Ordner](https://github.com/opendata-heilbronn/Wiki/media) des Repositories abspeichern
-- Im Wiki Artikel mit dem Tag 
+- Bilder im [Media Ordner](https://github.com/opendata-heilbronn/Wiki/tree/master/media) des Repositories abspeichern
+- Im Wiki Artikel das Bild mit folgendem Tag einbinden:  
+  `![Beschriftung](https://raw.githubusercontent.com/opendata-heilbronn/Wiki/master/media/DATEINAME.PNG)`
