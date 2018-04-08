@@ -6,4 +6,3 @@
   - [Lasercutter](Lasercutter)
   - [3D Drucker](3D-Drucker)
   - [CNC-Fräse](CNC-Fräse)
-- [Projekte](Projekte)
