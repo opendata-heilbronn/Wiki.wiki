@@ -8,8 +8,7 @@ Absaugung | 2-stufiges Filtersystem
 Steuerung | Corel Draw und Druckertreiber
 Dateiformate | Alle, die Corel Draw ordentlich importieren kann<br>(DXF, AI, SVG (mit Skalierung))
 
-
-Laserberechtigung haben:
+### Laserberechtigte Personen
 - Franz
 - Vale
 - Joni
