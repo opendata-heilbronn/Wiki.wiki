@@ -1,10 +1,13 @@
 ## Epilog Mini 24
 []() | []()
 --- | ---
+Laserschutzbeauftragter | Thomas Wendt
 Laserleistung | 30W
 Arbeitsbereich | 610 x 305 mm
 Absaugung | 2-stufiges Filtersystem
-Laserschutzbeauftragter | Thomas Wendt
+Steuerung | Corel Draw und Druckertreiber
+Dateiformate | Alle, die Corel Draw ordentlich importieren kann<br>(DXF, AI, SVG (mit Skalierung))
+
 
 Laserberechtigung haben:
 - Franz
