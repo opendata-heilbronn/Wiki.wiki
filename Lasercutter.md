@@ -25,4 +25,4 @@ Holzpappe | 3mm | 297 x 210 mm (A4) | 1,50€ | 30<br>72 |
 Holzpappe | 1,5mm | 297 x 210 mm (A4) | 1,00€ | | 
 
 ### Vorgehensweise
-Wenn du etwas gelasert haben möchtest, spreche eine Person mit Laserberechtigung an und speichere dein Design auf dem [Datenaustasch](https://github.com/opendata-heilbronn/Wiki/wiki/FabLab#datenaustausch).
+Wenn du etwas gelasert haben möchtest, sprich eine Person mit Laserberechtigung an und speichere dein Design auf dem [Datenaustasch](https://github.com/opendata-heilbronn/Wiki/wiki/FabLab#datenaustausch).
