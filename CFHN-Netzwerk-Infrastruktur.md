@@ -2,7 +2,12 @@
 ## HP Server
 Verwendungszweck
 - Docker Host
-- Portainer
+- [Portainer](http://192.168.178.5:9000)
+- [Chronograf](http://192.168.178.5:8888)
+- [Grafana](http://192.168.178.5:3000)
+- Influx (:8086)
+- MariaDB (:3306)
+- DNS (:53)
 
 | Technische  | Daten                                                         |
 | ------------|---------------------------------------------------------------|
