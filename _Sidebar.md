@@ -1,5 +1,6 @@
 - [Home](Home)
 - Allgemeines
+  - [FAQ](FAQ)
   - [Hitchhiker’s Guide to the CfH](Hitchhiker’s-Guide-to-the-CfH)
   - [Als-Letztes-Gehen-Checkliste](Als-Letztes-Gehen-Checkliste)
 - [FabLab](FabLab)
