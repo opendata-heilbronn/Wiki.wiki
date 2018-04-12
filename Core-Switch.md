@@ -12,7 +12,7 @@ Standort: Serverschrank 5. OG
 | 6       | PP1.6 Meeting-Raum          |                          |
 | 7       | PP1.2                       |                          |
 | 8       | PP1.8 Raum Adrian           | Unmanaged Switch, IP-Phone Adrian
-| 9       | PP1.9                       |                          |
+| 9       | PP1.9 Tisch 1 (Fernseher)   | Tisch 1 Switch           |
 | 10      | PoE=>PP1.1                  | Gateway 2                |
 | 11      | P1.17                       | Anexia                   |
 | 12      | PP1.12 Getränke             | MateLight Pi, Scanner    |
