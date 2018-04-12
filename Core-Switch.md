@@ -9,7 +9,7 @@ Standort: Serverschrank 5. OG
 | 3       | PP2.3                       | unbelegter Port          |
 | 4       | Serverschrank               | HP iLo                   |
 | 5       | PP1.5                       |                          |
-| 6       | PP1.6 Meeting-Raum          |                          |
+| 6       | PP1.6 Meeting-Raum          | unbelegter Port          |
 | 7       | PP1.2                       |                          |
 | 8       | PP1.8 Raum Adrian           | Unmanaged Switch, IP-Phone Adrian
 | 9       | PP1.9 Tisch 1 (Fernseher)   | Tisch 1 Switch           |
