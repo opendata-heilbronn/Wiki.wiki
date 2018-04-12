@@ -5,6 +5,8 @@ Hier werden alle Informationen gesammelt, die von allgemeinem Interesse sind.
 Weitere Informationen findet man auch auf der [Website](http://codeforheilbronn.de).
 
 ## Guidelines zum Beitragen
+- Du benötigst einen GitHub Account zum Beitragen, der in der [Opendata Orga](https://github.com/orgs/opendata-heilbronn/people) ist.
+  - Falls du nicht in der Orga bist, oder du trotzdem keine Berechtigung hast, wende dich einfach an einen der [Admins](https://github.com/orgs/opendata-heilbronn/people?query=+role%3Aowner).
 - Wenn es zu dem Projekt, das man dokumentieren möchte bereits ein Repository gibt, bitte dort das Wiki pflegen und hier verlinken.
 - Bitte keine Zugangsdaten oder andere sensitive Infos in das Wiki schreiben.
 - Grob an der bereits vorhandenen Seitenstruktur orientieren.
