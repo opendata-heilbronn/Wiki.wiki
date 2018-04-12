@@ -9,6 +9,6 @@ Services:
 |------------:|-----------------------|
 | 1           | Uplink 1&1            |
 | 2           | Uplink Unitymedia     |
-| 3           | LAN => [Switch](Core-Switch) |
+| 3           | LAN => [Switch](Core-Switch) #20|
 | 4           | unbelegt              |
 | 5 (Console) | unbelegt              |
