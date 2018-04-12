@@ -4,9 +4,9 @@ Standort: Serverschrank 5. OG
 
 | Port Nr | Ziel                        | Gerät(e)                 |
 |--------:|-----------------------------|--------------------------|
-| 1       | PP2.2                       |                          |
+| 1       | PP2.2                       | Fablab Fräse             |
 | 2       | PP2.1 Fablab                | Fablab AP                |
-| 3       | PP2.3                       |                          |
+| 3       | PP2.3                       | unbelegter Port          |
 | 4       | Serverschrank               | HP iLo                   |
 | 5       | PP1.5                       |                          |
 | 6       | PP1.6 Meeting-Raum          |                          |
