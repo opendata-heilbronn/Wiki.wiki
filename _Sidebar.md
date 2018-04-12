@@ -10,6 +10,6 @@
 - [Netzwerk-Infrastruktur](CFHN-Netzwerk-Infrastruktur)
   - [HP Server](HP-Server)
   - [Bambus](Bambus)
-  - [RGB Pi](RGB-Pi)
+  - [RGB Pi](CFHN-Netzwerk-Infrastruktur#RGB-Pi)
   - [Core Switch](Core-Switch)
   - [Load Balancer](Load-Balancer)
