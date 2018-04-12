@@ -6,10 +6,13 @@ Weitere Informationen findet man auch auf der [Website](http://codeforheilbronn.
 
 ## Guidelines zum Beitragen
 - Du benötigst einen GitHub Account zum Beitragen, der in der [Opendata Orga](https://github.com/orgs/opendata-heilbronn/people) ist.
-  - Falls du nicht in der Orga bist, oder du trotzdem keine Berechtigung hast, wende dich einfach an einen der [Admins](https://github.com/orgs/opendata-heilbronn/people?query=+role%3Aowner).
-- Wenn es zu dem Projekt, das man dokumentieren möchte bereits ein Repository gibt, bitte dort das Wiki pflegen und hier verlinken.
+  - Falls du nicht in der Orga bist, oder du trotzdem keine Berechtigung hast, schreibe einfach ein [Issue](https://github.com/opendata-heilbronn/Wiki/issues/new?title=Beitrittsanfrage&labels=access%20request), oder wende dich an einen der [Admins](https://github.com/orgs/opendata-heilbronn/people?query=+role%3Aowner).
+- Fehlt dir eine Information oder ein Themenbereich und du kannst sie nicht selbst hinzufügen, stelle entweder eine Frage im [FAQ](https://github.com/opendata-heilbronn/Wiki/wiki/FAQ), oder schreibe ein [Issue](https://github.com/opendata-heilbronn/Wiki/issues/new?labels=content%20missing).
+- Projektdokumentationen sollen je nach Umfang entweder auf der Website, oder im jeweiligen Projektwiki gepflegt werden.
 - Bitte keine Zugangsdaten oder andere sensitive Infos in das Wiki schreiben.
 - Grob an der bereits vorhandenen Seitenstruktur orientieren.
+- Fehlende Informationen dürfen immer ergänzt werden.
+- Bei vermeindlich falschen Informationen, dies unter Umständen es erst mit dem ursprünglichen Autor besprechen.
 
 ### Bilder einfügen
 - Bilder im [Media Ordner](https://github.com/opendata-heilbronn/Wiki/tree/master/media) des Repositories abspeichern
