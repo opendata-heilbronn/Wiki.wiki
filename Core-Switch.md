@@ -23,7 +23,7 @@ Standort: Serverschrank 5. OG
 | 17      | PP1.20 Tisch 2              | Tisch 2 Switch, LoRa Gateway 1
 | 18      | unbelegt                    |                          |
 | 19      | PP1.19                      | PoE=>UAP-AC-PRO=>AppleTV |
-| 20      | Serverschrank               | Load balancer #3         |
+| 20      | Serverschrank               | [Load balancer](Load-balancer) #3         |
 | 21      | PP1.18                      | ENVY, AP9                |
 | 22      | 6. OG                       |                          |U
 | 24      | unbelegt                    |                          |
