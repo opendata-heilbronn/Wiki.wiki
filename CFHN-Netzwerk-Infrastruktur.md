@@ -14,7 +14,7 @@ Verwendungszweck:
 - [Steuerung für RGB Streifen](http://192.168.178.168:8082/devices)
 - [Unifi Controller](https://192.168.178.168:8443)
 
-Hardware: Raspberry Pi Model \[?]
+Hardware: Raspberry Pi Model 3B
 
 SSH-Port: 22022
 
