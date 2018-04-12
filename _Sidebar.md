@@ -8,3 +8,8 @@
   - [3D Drucker](3D-Drucker)
   - [CNC-Fräse](CNC-Fräse)
 - [Netzwerk-Infrastruktur](CFHN-Netzwerk-Infrastruktur)
+  - [HP Server](HP-Server)
+  - [Bambus](Bambus)
+  - [RGB Pi](RGB-Pi)
+  - [Core Switch](Core-Switch)
+  - [Load Balancer](Load-Balancer)
