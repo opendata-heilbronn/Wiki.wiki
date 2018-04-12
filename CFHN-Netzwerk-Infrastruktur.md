@@ -16,6 +16,8 @@ Verwendungszweck:
 
 Hardware: Raspberry Pi Model \[?]
 
+SSH-Port: 22022
+
 # Netzwerk
 ## Core Switch
 Hauptseite: [Core Switch](Core-Switch)
