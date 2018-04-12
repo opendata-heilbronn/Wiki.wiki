@@ -20,12 +20,11 @@ Standort: Serverschrank 5. OG
 | 14      | Serverschrank               | RGB Pi                   |
 | 15      | PP1.15                      | AP IOT                   |
 | 16      | PP1.16                      | rb-hn-router1            |
-| 17      | PP1.20                      | LoRa Gateway 1           |
+| 17      | PP1.20 Tisch 2              | Tisch 2 Switch, LoRa Gateway 1
 | 18      | unbelegt                    |                          |
 | 19      | PP1.19                      | PoE=>UAP-AC-PRO=>AppleTV |
 | 20      | Serverschrank               | Load balancer #3         |
 | 21      | PP1.18                      | ENVY, AP9                |
-| 22      | 6. OG                       |                          |
-| 23      | Serverschrank               | [HP Server](HP-Server)   |
+| 22      | 6. OG                       |                          |U
 | 24      | unbelegt                    |                          |
 
