@@ -1,4 +1,4 @@
-Netzwerkverantwortlicher: [Patrick Hahn](https://github.com/patrick246) [Telegram](http://t.me/patrick246)
+Netzwerkverantwortlicher: [Patrick Hahn](https://github.com/patrick246), [Telegram](http://t.me/patrick246)
 
 # Server
 ## HP Server
