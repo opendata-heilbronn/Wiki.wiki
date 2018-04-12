@@ -5,10 +5,10 @@ Standort: Serverschrank 5. OG
 Services:
 - DHCP
 
-| Port Nr | Ziel | Gerät |
-|--------:|------|-------|
-| 1       |      |       |
-| 2       |      |       |
-| 3       |      |       |
-| 4       |      |       |
-
+| Port Nr     | Ziel                  | 
+|------------:|-----------------------|
+| 1           | Uplink 1&1            |
+| 2           | Uplink Unitymedia     |
+| 3           | LAN => Switch         |
+| 4           | unbelegt              |
+| 5 (Console) | unbelegt              |
