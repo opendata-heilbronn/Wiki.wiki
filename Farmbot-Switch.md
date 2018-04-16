@@ -3,11 +3,13 @@ _to be completed!_
 ## Allgemein
 
 Standort: Farmbot-Raum
+
 Systemname: rb-hn-router1
 
 ## Konfiguration
 
 Port 1: WAN
+
 Port 2..5: LAN (Bridged)
 
 VPN: L2TP/IPSEC Tunnel zu rb-ww-mikroelek 
