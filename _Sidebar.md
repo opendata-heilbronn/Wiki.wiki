@@ -12,4 +12,5 @@
   - [Bambus](Bambus)
   - [RGB Pi](CFHN-Netzwerk-Infrastruktur#rgb-pi)
   - [Core Switch](Core-Switch)
+  - [Farmbot Switch](Farmbot-Switch)
   - [Load Balancer](Load-Balancer)
