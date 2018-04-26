@@ -11,3 +11,5 @@ Momentan längerfristige Ausgabe an Leon.
 Inventarnummer: *ToDo*
 
 HP EliteBook 8460p, i5-2540M (2x 2,6 GHz), 4 GB RAM, 226 GB SSD, 14" 1366x768
+
+Ubuntu 16.04 LTS
