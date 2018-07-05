@@ -11,3 +11,6 @@
   - Welche sind aktuell, vor kurzem abgeschlossen, etc.
 - Abendablauf
   - Kann Projekten anderer zugucken, bei Interesse einfach fragen, Teilnehmer sind fast immer bereit, zu erklären, was sie gerade machen
+- In die Telegram Gruppe einladen
+  - Pizza bestellen kurz erklären
+- (Auf Getränke einräumen aufmerksam machen)
