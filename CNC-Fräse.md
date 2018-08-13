@@ -8,6 +8,9 @@ Dateiformate | DXF
 ### 2018-08-13
 Fräse funktioniert einwandfrei. Bisher wurde Alu, Plexiglas, Holz und Kunstharz getestet.
 
+Drehgeschwindigkeit und Fahrgeschwindigkeit wurden immer experimentell bestimmt. 6mm/s sind aber immer i.o.
+Bei Plexiglas habe ich 10-15mm/s erfolgreich getestet. Zu langsame Geschwindigkeit führt hier zu Problemen.
+
 ### 2018-07.05
 Nach einem Gespräch mit Niklas stellte sich heraus, dass sie exakt das gleiche Fehlerbild hatten und es wohl daran läge, dass die Spindel durch die Motorbürsten so viele Störungen in die Elektronik bringt, dass Kommunikationsprobleme auftreten. Haben sie die Spindel in eine andere Phase eingesteckt, bzw. eine andere Spindel eingebaut, war das Problem nicht mehr da.
 
