@@ -5,7 +5,15 @@ Ansprechperson  | Leandro
 Software | nccad7.5
 Dateiformate | DXF 
 
-### Aktueller Stand
+### 2018-08-13
+Fräse funktioniert einwandfrei. Bisher wurde Alu, Plexiglas, Holz und Kunstharz getestet.
+
+### 2018-07.05
+Nach einem Gespräch mit Niklas stellte sich heraus, dass sie exakt das gleiche Fehlerbild hatten und es wohl daran läge, dass die Spindel durch die Motorbürsten so viele Störungen in die Elektronik bringt, dass Kommunikationsprobleme auftreten. Haben sie die Spindel in eine andere Phase eingesteckt, bzw. eine andere Spindel eingebaut, war das Problem nicht mehr da.
+
+Das soll nun bei der nächsten Gelegenheit verifiziert werden.
+
+### Erster Test
 Aktuell liegt an der Fräse noch ein Defekt vor, der behoben werden muss, bevor sie aktiv eingesetzt werden kann.
 
 #### Fehlerbild
@@ -24,8 +32,3 @@ Aktuell liegt an der Fräse noch ein Defekt vor, der behoben werden muss, bevor 
 - Außerdem fährt sie ab und zu in Z-Richtung zu weit nach oben, über den Endstop hinaus. Danach muss sie wieder erneut gehomed werden.
 
 Das Fehlerbild wurde nochmal direkt mit G-Code verifiziert und die Vermutung mit der Abarbeitung der Befehle bestätigt.
-
-**UPDATE**  
-Nach einem Gespräch mit Niklas stellte sich heraus, dass sie exakt das gleiche Fehlerbild hatten und es wohl daran läge, dass die Spindel durch die Motorbürsten so viele Störungen in die Elektronik bringt, dass Kommunikationsprobleme auftreten. Haben sie die Spindel in eine andere Phase eingesteckt, bzw. eine andere Spindel eingebaut, war das Problem nicht mehr da.
-
-Das soll nun bei der nächsten Gelegenheit verifiziert werden.
