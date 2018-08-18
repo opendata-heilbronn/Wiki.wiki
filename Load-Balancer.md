@@ -1,3 +1,5 @@
+TP-Link TL-ER5120 v2.0 
+
 IP: [192.168.178.1](http://192.168.178.1)
 
 Standort: Serverschrank 5. OG
