@@ -3,6 +3,7 @@
   - [FAQ](FAQ)
   - [Hitchhiker’s Guide to the CfH](Hitchhiker’s-Guide-to-the-CfH)
   - [Als-Letztes-Gehen-Checkliste](Als-Letztes-Gehen-Checkliste)
+- [my.cfhn.it](my.cfhn.it)
 - [FabLab](FabLab)
   - [Lasercutter](Lasercutter)
   - [3D Drucker](3D-Drucker)
