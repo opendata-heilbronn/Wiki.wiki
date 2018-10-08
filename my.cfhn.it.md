@@ -19,4 +19,4 @@ Folgende Infrastruktur steht für MyCFHN bereit
  - Traefik als Reverse Proxy, Load Balancer, SSL Termination (Let's Encrypt)
  - VPN auf den Raspberry Pi im Cowo
 
-Bei weiteren Infrastruktur-Wünschen, bitte auf den Infrastruktur-Verantwortlichen/ein Vorstandsmitlglied zugehen.
+Bei weiteren Infrastruktur-Wünschen, bitte auf den Infrastruktur-Verantwortlichen/ein Vorstandsmitglied zugehen.
