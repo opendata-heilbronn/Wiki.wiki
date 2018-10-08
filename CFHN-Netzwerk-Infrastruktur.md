@@ -3,7 +3,9 @@ Netzwerkverantwortlicher: [Patrick Hahn](https://github.com/patrick246), [Telegr
 # Server
 ## CFHN Server
 Netcup Root-Server "RS 1000 G8"
-CPU: 2 dedizierte Kerne eines Xeon® Gold 6140
+ - CPU: 2 dedizierte Kerne eines Xeon® Gold 6140
+ - RAM: 8 GB DDR4 ECC
+ - Disk: 320 GB SAS RAID10
 
 ## Bambus
 Hauptseite: [Bambus](Bambus)
