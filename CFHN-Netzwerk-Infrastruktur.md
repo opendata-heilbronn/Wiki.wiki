@@ -1,12 +1,9 @@
 Netzwerkverantwortlicher: [Patrick Hahn](https://github.com/patrick246), [Telegram](http://t.me/patrick246)
 
 # Server
-## HP Server
-Hauptseite: [HP Server](HP-Server)
-
-- [Portainer](http://192.168.178.5:9000)
-- [Chronograf](http://192.168.178.5:8888)
-- [Grafana](http://192.168.178.5:3000)
+## CFHN Server
+Netcup Root-Server "RS 1000 G8"
+CPU: 2 dedizierte Kerne eines Xeon® Gold 6140
 
 ## Bambus
 Hauptseite: [Bambus](Bambus)
