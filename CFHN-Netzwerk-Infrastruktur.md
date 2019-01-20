@@ -7,9 +7,6 @@ Netcup Root-Server "RS 1000 G8"
  - RAM: 8 GB DDR4 ECC
  - Disk: 320 GB SAS RAID10
 
-## Bambus
-Hauptseite: [Bambus](Bambus)
-
 ## RGB Pi
 Verwendungszweck: 
 - [Steuerung für RGB Streifen](http://192.168.178.168:8082/devices)
