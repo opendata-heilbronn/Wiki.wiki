@@ -12,7 +12,6 @@
   - [CNC-Fräse](CNC-Fräse)
 - [Netzwerk-Infrastruktur](CFHN-Netzwerk-Infrastruktur)
   - [HP Server](HP-Server)
-  - [Bambus](Bambus)
   - [RGB Pi](CFHN-Netzwerk-Infrastruktur#rgb-pi)
   - [Core Switch](Core-Switch)
   - [Farmbot Switch](Farmbot-Switch)
