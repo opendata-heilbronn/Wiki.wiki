@@ -16,3 +16,4 @@
   - [Core Switch](Core-Switch)
   - [Farmbot Switch](Farmbot-Switch)
   - [Load Balancer](Load-Balancer)
+- [Service-Infrastruktur](Infrastruktur)
